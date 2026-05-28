@@ -66,7 +66,7 @@ function Navbar() {
                     to='/'
                     className='text-3xl font-extrabold text-black dark:text-white tracking-wide hover:text-blue-500 transition duration-300'
                 >
-                    MERN Blog
+                    Blogs !!!
                 </Link>
 
                 {/* NAV LINKS */}
